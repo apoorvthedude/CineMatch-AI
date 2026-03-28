@@ -4,6 +4,29 @@ A **content-based movie recommendation** web app built with **Streamlit**. Pick 
 
 Offline training and matrix export live in the companion **[Google Colab notebook](https://colab.research.google.com/drive/1khtMgocxteTVURqWp-JItqhhtAbGQzRF?usp=sharing)** (open the link while signed into Google). This repository hosts the **serving app** and deployment config for **Heroku**.
 
+## Screenshot
+
+![CineMatch AI — select a movie and get five similar titles with TMDB posters](docs/screenshot.png)
+
+### How to add or replace the screenshot in this README
+
+1. **Save the image** in the repo (this project uses `docs/screenshot.png`). Any common name works; keep the path consistent with the line below.
+2. **Embed it in Markdown** using a *relative* path so GitHub renders it on the repo home page:
+
+   ```markdown
+   ![Short description of what the image shows](docs/screenshot.png)
+   ```
+
+3. **Commit the image and README** together:
+
+   ```bash
+   git add docs/screenshot.png README.md
+   git commit -m "docs: add app screenshot"
+   git push
+   ```
+
+   GitHub does not host images from your PC unless they are in the repository (or you use a URL). Avoid absolute paths like `C:\...` or `/home/...`.
+
 ---
 
 ## Features
@@ -91,8 +114,10 @@ The app loads both once at startup, then answers queries by **indexing** into th
 ```
 MovieRecommendation/
 ├── app.py              # Streamlit UI + recommendation + TMDB poster fetch
-├── movies.pkl          # Movie metadata (not in repo if large — add to .gitignore if needed)
-├── similarity.pkl      # Precomputed similarity matrix
+├── docs/
+│   └── screenshot.png  # README screenshot (replace to update the preview)
+├── movies.pkl          # Movie metadata (gitignored if large)
+├── similarity.pkl      # Precomputed similarity matrix (gitignored if large)
 ├── requirements.txt    # Pinned dependencies
 ├── Procfile            # Heroku: run setup then Streamlit
 ├── setup.sh            # Heroku bootstrap (install deps / Streamlit config)
