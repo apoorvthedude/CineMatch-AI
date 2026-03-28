@@ -1,4 +1,4 @@
-# Movie Recommender
+# CineMatch AI
 
 A **content-based movie recommendation** web app built with **Streamlit**. Pick a film, get five similar titles with posters from [The Movie Database (TMDB)](https://www.themoviedb.org/) API.
 
