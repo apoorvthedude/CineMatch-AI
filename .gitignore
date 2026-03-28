@@ -4,5 +4,3 @@
 # Large local data (regenerate from Colab or use Git LFS if you need them in the repo)
 movies.pkl
 similarity.pkl
-
-Pr
